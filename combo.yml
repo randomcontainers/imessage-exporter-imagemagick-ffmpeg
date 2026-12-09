@@ -1,0 +1,5 @@
+# Generated from the combos section of randomcontainers/imessage-exporter package.yml by randomcontainers/ci.
+# Do not edit; change package.yml in randomcontainers/imessage-exporter instead.
+name: imessage-exporter-imagemagick-ffmpeg
+owner: imessage-exporter
+with: [imagemagick, ffmpeg]
