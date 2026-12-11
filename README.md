@@ -47,7 +47,7 @@ The working directory is `/work`. The image runs as UID 1000, and any other UID 
 | Package | License | Repository |
 |---|---|---|
 | [iMessage Exporter](https://github.com/ReagentX/imessage-exporter) | `GPL-3.0-or-later AND MIT AND Apache-2.0 AND Zlib AND blessing AND Unicode-3.0 AND Apache-2.0 WITH LLVM-exception` | [randomcontainers/imessage-exporter](https://github.com/randomcontainers/imessage-exporter) |
-| [ImageMagick](https://imagemagick.org/) | `ImageMagick AND LGPL-3.0-or-later` | [randomcontainers/imagemagick](https://github.com/randomcontainers/imagemagick) |
+| [ImageMagick](https://imagemagick.org/) | `ImageMagick AND LGPL-3.0-or-later AND BSD-3-Clause` | [randomcontainers/imagemagick](https://github.com/randomcontainers/imagemagick) |
 | [FFmpeg](https://ffmpeg.org/) | `GPL-3.0-or-later AND MPL-2.0 AND BSD-3-Clause AND Zlib AND Unlicense` | [randomcontainers/ffmpeg](https://github.com/randomcontainers/ffmpeg) |
 
 ## Verifying
@@ -76,7 +76,7 @@ The images are rebuilt when a new image of a package above is published, for exa
 
 ## Licenses
 
-The image contents are licensed under `GPL-3.0-or-later AND MIT AND Apache-2.0 AND Zlib AND blessing AND Unicode-3.0 AND Apache-2.0 WITH LLVM-exception AND ImageMagick AND LGPL-3.0-or-later AND MPL-2.0 AND BSD-3-Clause AND Unlicense`. The version of each package is in `/usr/local/share/randomcontainers/<package>/version` and its license files are in `/usr/local/share/randomcontainers/<package>/licenses/`.
+The image contents are licensed under `GPL-3.0-or-later AND MIT AND Apache-2.0 AND Zlib AND blessing AND Unicode-3.0 AND Apache-2.0 WITH LLVM-exception AND ImageMagick AND LGPL-3.0-or-later AND BSD-3-Clause AND MPL-2.0 AND Unlicense`. The version of each package is in `/usr/local/share/randomcontainers/<package>/version` and its license files are in `/usr/local/share/randomcontainers/<package>/licenses/`.
 
 Corresponding source:
 
